@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "652949615285",
+    "project_id": "lively-citizen-473417-v0",
+    "storage_bucket": "lively-citizen-473417-v0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652949615285:android:88613f84e707405a6b84fc",
+        "android_client_info": {
+          "package_name": "com.example.tamil_nadu_tourism"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "652949615285-fm6m517gg413tdb7f2j8tust4097jt9c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAas63njvEP4XvkQicdq7CqZfYNeTmUOfM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "652949615285-fm6m517gg413tdb7f2j8tust4097jt9c.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

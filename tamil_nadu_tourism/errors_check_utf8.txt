@@ -1,0 +1,29 @@
+﻿Analyzing tamil_nadu_tourism...                                 
+
+  error - The class 'GoogleSignIn' doesn't have an unnamed constructor - lib\features\authentication\data\repositories\firebase_auth_repository.dart:7:38 - new_with_undefined_constructor_default
+  error - The method 'signIn' isn't defined for the type 'GoogleSignIn' - lib\features\authentication\data\repositories\firebase_auth_repository.dart:27:65 - undefined_method
+   info - Uses 'await' on an instance of 'GoogleSignInAuthentication', which is not a subtype of 'Future' - lib\features\authentication\data\repositories\firebase_auth_repository.dart:30:51 - await_only_futures
+  error - The getter 'accessToken' isn't defined for the type 'GoogleSignInAuthentication' - lib\features\authentication\data\repositories\firebase_auth_repository.dart:32:31 - undefined_getter
+  error - The getter 'currentUser' isn't defined for the type 'GoogleSignIn' - lib\features\authentication\data\repositories\firebase_auth_repository.dart:47:25 - undefined_getter
+
+flutter : 5 issues 
+found. (ran in 2.1s)
+At line:1 char:1
++ flutter analyze 
+--no-pub > errors_che
+ck_final.txt 2>&1; 
+Select-String ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (5 issue   
+ s found. (ran in    
+ 2.1s):String) [    
+], RemoteExcepti    
+on
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
